@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Sang 👋
 
-<!--
-**SA-NG-OC/SA-NG-OC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a third-year Software Engineering student at UIT – VNU-HCM, focused on backend development. 
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+
+**Languages:** C#, TypeScript, JavaScript, SQL, HTML/CSS
+
+**Backend:** NestJS · Node.js (Express)
+
+**Databases & Infra:** PostgreSQL · Redis · BullMQ · Drizzle ORM · Docker
+
+**Auth & Security:** JWT · OAuth2 (Google) · RBAC
+
+**Other:** WebSockets · Cloudinary · Git/GitHub · Postman · Figma
+
+**Architecture:** REST API · 3-layer architecture · Design Patterns (Singleton, Factory, Strategy, Repository) · SOLID Principles
+---
+
+## 📫 Contact
+
+✉️ sang22102005@gmail.com
