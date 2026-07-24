@@ -1,6 +1,6 @@
 # Hi, I'm Sang 👋
 
-I'm a third-year Software Engineering student at UIT – VNU-HCM, focused on backend development. I enjoy building clean, well-structured APIs and learning how real-world systems are designed.
+I'm a Software Engineering student at UIT – VNU-HCM, focused on backend development. I enjoy building clean, well-structured APIs and learning how real-world systems are designed.
 
 ---
 
